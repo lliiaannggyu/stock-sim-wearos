@@ -74,3 +74,7 @@ echo "sdk.dir=/path/to/android-sdk" > local.properties
 | 股票搜索 | 腾讯 smartbox |
 
 > ⚠️ 本应用仅供学习交流，不构成任何投资建议。行情数据来自公开免费接口，可能有延迟；账户数据仅保存在设备本地。
+
+## 许可
+
+本项目以 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0）发布，详见 [LICENSE](LICENSE)。
